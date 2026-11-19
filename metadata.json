@@ -1,0 +1,324 @@
+{
+  "totalCaptured": 53,
+  "modules": {},
+  "screenshots": [
+    {
+      "folder": "01_Authentication",
+      "file": "01_Login_Page.png",
+      "path": "Finvora_Feature_Documentation/01_Authentication/01_Login_Page.png",
+      "description": "Finvora Secure Sign In Portal with Email & Google OAuth"
+    },
+    {
+      "folder": "01_Authentication",
+      "file": "02_Signup_Page.png",
+      "path": "Finvora_Feature_Documentation/01_Authentication/02_Signup_Page.png",
+      "description": "Finvora User Registration and Account Creation Portal"
+    },
+    {
+      "folder": "01_Authentication",
+      "file": "03_Forgot_Password_Screen.png",
+      "path": "Finvora_Feature_Documentation/01_Authentication/03_Forgot_Password_Screen.png",
+      "description": "Password Reset and Email OTP Verification Interface"
+    },
+    {
+      "folder": "02_Company_Setup",
+      "file": "01_Companies_Directory.png",
+      "path": "Finvora_Feature_Documentation/02_Company_Setup/01_Companies_Directory.png",
+      "description": "Multi-Company Workspace Switcher and Directory"
+    },
+    {
+      "folder": "02_Company_Setup",
+      "file": "02_Create_Company_Wizard.png",
+      "path": "Finvora_Feature_Documentation/02_Company_Setup/02_Create_Company_Wizard.png",
+      "description": "Create Company Onboarding Form with Financial Year and GSTIN"
+    },
+    {
+      "folder": "02_Company_Setup",
+      "file": "03_Archived_Companies.png",
+      "path": "Finvora_Feature_Documentation/02_Company_Setup/03_Archived_Companies.png",
+      "description": "Archived Companies Panel with Restore and Purge Lifecycle"
+    },
+    {
+      "folder": "03_Dashboard",
+      "file": "01_Executive_KPI_Dashboard.png",
+      "path": "Finvora_Feature_Documentation/03_Dashboard/01_Executive_KPI_Dashboard.png",
+      "description": "Executive Dashboard with Real-Time Revenue, Expense and Profit Metrics"
+    },
+    {
+      "folder": "03_Dashboard",
+      "file": "02_Cash_and_Bank_Summary.png",
+      "path": "Finvora_Feature_Documentation/03_Dashboard/02_Cash_and_Bank_Summary.png",
+      "description": "Cash and Bank Account Position with Live Voucher Feed"
+    },
+    {
+      "folder": "04_Accounting",
+      "file": "01_Ledger_Groups_Hierarchy.png",
+      "path": "Finvora_Feature_Documentation/04_Accounting/01_Ledger_Groups_Hierarchy.png",
+      "description": "Double-Entry Ledger Groups Hierarchy (Assets, Liabilities, Income, Expenses)"
+    },
+    {
+      "folder": "05_Vouchers",
+      "file": "01_Vouchers_Registry_All.png",
+      "path": "Finvora_Feature_Documentation/05_Vouchers/01_Vouchers_Registry_All.png",
+      "description": "Voucher Master Register with Status, Date and Amount Filters"
+    },
+    {
+      "folder": "05_Vouchers",
+      "file": "02_Voucher_Entry_Form_Overview.png",
+      "path": "Finvora_Feature_Documentation/05_Vouchers/02_Voucher_Entry_Form_Overview.png",
+      "description": "Voucher Form Entry Interface with Double-Entry Ledger Posting"
+    },
+    {
+      "folder": "05_Vouchers",
+      "file": "04_Smart_Voucher_Import.png",
+      "path": "Finvora_Feature_Documentation/05_Vouchers/04_Smart_Voucher_Import.png",
+      "description": "Smart Voucher Import Panel for Excel and Automated Data Extraction"
+    },
+    {
+      "folder": "05_Vouchers",
+      "file": "05_Voucher_Trash_Panel.png",
+      "path": "Finvora_Feature_Documentation/05_Vouchers/05_Voucher_Trash_Panel.png",
+      "description": "Voucher Trash Panel with Soft Deletion and Instant Restore"
+    },
+    {
+      "folder": "05_Vouchers",
+      "file": "06_Recurring_Vouchers_Automation.png",
+      "path": "Finvora_Feature_Documentation/05_Vouchers/06_Recurring_Vouchers_Automation.png",
+      "description": "Recurring Voucher Templates and Automated Schedule Management"
+    },
+    {
+      "folder": "06_Ledgers",
+      "file": "01_Ledger_Directory_Table.png",
+      "path": "Finvora_Feature_Documentation/06_Ledgers/01_Ledger_Directory_Table.png",
+      "description": "Chart of Ledgers Directory with Balances, Groups and Search"
+    },
+    {
+      "folder": "06_Ledgers",
+      "file": "03_Ledger_Duplicates_Audit.png",
+      "path": "Finvora_Feature_Documentation/06_Ledgers/03_Ledger_Duplicates_Audit.png",
+      "description": "Ledger Duplicates and Anomaly Audit View"
+    },
+    {
+      "folder": "07_Smart_Numbering",
+      "file": "01_Smart_Voucher_Sequences.png",
+      "path": "Finvora_Feature_Documentation/07_Smart_Numbering/01_Smart_Voucher_Sequences.png",
+      "description": "Automated Voucher Numbering Sequences, Prefixes and Formats"
+    },
+    {
+      "folder": "08_Chart_of_Accounts",
+      "file": "01_Chart_of_Accounts_Hierarchy.png",
+      "path": "Finvora_Feature_Documentation/08_Chart_of_Accounts/01_Chart_of_Accounts_Hierarchy.png",
+      "description": "Hierarchical Chart of Accounts Structure with Real-Time Balances"
+    },
+    {
+      "folder": "09_Inventory",
+      "file": "01_Stock_Items_Register.png",
+      "path": "Finvora_Feature_Documentation/09_Inventory/01_Stock_Items_Register.png",
+      "description": "Stock Items Master Register with Quantities, Valuation and HSN Codes"
+    },
+    {
+      "folder": "09_Inventory",
+      "file": "02_Bill_of_Materials_BoM.png",
+      "path": "Finvora_Feature_Documentation/09_Inventory/02_Bill_of_Materials_BoM.png",
+      "description": "Bill of Materials (BoM) Recipe Configuration for Manufacturing"
+    },
+    {
+      "folder": "09_Inventory",
+      "file": "03_Manufacturing_Production_Journals.png",
+      "path": "Finvora_Feature_Documentation/09_Inventory/03_Manufacturing_Production_Journals.png",
+      "description": "Manufacturing Journal Entry and Stock Transformation Interface"
+    },
+    {
+      "folder": "09_Inventory",
+      "file": "04_Categories_and_Godowns_Setup.png",
+      "path": "Finvora_Feature_Documentation/09_Inventory/04_Categories_and_Godowns_Setup.png",
+      "description": "Multi-Warehouse Godowns and Stock Categories Management"
+    },
+    {
+      "folder": "10_Sales",
+      "file": "01_Sales_Voucher_Entry_Form.png",
+      "path": "Finvora_Feature_Documentation/10_Sales/01_Sales_Voucher_Entry_Form.png",
+      "description": "Sales Voucher Creation Form with Customer Ledger, Items and Tax Calculations"
+    },
+    {
+      "folder": "10_Sales",
+      "file": "02_Sales_Invoices_Register.png",
+      "path": "Finvora_Feature_Documentation/10_Sales/02_Sales_Invoices_Register.png",
+      "description": "Sales Invoices and Receivable Transactions Register"
+    },
+    {
+      "folder": "11_Purchases",
+      "file": "01_Purchase_Voucher_Entry_Form.png",
+      "path": "Finvora_Feature_Documentation/11_Purchases/01_Purchase_Voucher_Entry_Form.png",
+      "description": "Purchase Bill Entry Form with Vendor Details and Expense Ledger Split"
+    },
+    {
+      "folder": "11_Purchases",
+      "file": "02_Purchase_Bills_Register.png",
+      "path": "Finvora_Feature_Documentation/11_Purchases/02_Purchase_Bills_Register.png",
+      "description": "Purchase Bills and Accounts Payable Transactions Register"
+    },
+    {
+      "folder": "12_Banking",
+      "file": "01_Bank_Reconciliation_Dashboard.png",
+      "path": "Finvora_Feature_Documentation/12_Banking/01_Bank_Reconciliation_Dashboard.png",
+      "description": "Bank Reconciliation Workspace comparing Book Balance vs Bank Feed"
+    },
+    {
+      "folder": "12_Banking",
+      "file": "03_Cheque_Register_Overview.png",
+      "path": "Finvora_Feature_Documentation/12_Banking/03_Cheque_Register_Overview.png",
+      "description": "Cheque Register with Cheques Issued, Received, Cleared and Bounced"
+    },
+    {
+      "folder": "13_Reports",
+      "file": "01_Profit_and_Loss_Statement.png",
+      "path": "Finvora_Feature_Documentation/13_Reports/01_Profit_and_Loss_Statement.png",
+      "description": "Statutory Profit & Loss Statement with Gross and Net Profit Analysis"
+    },
+    {
+      "folder": "13_Reports",
+      "file": "02_Balance_Sheet.png",
+      "path": "Finvora_Feature_Documentation/13_Reports/02_Balance_Sheet.png",
+      "description": "Statutory Balance Sheet with Assets, Liabilities and Equity Breakdown"
+    },
+    {
+      "folder": "13_Reports",
+      "file": "03_Trial_Balance_Report.png",
+      "path": "Finvora_Feature_Documentation/13_Reports/03_Trial_Balance_Report.png",
+      "description": "Trial Balance Ledger Verification with Balanced Debit and Credit Totals"
+    },
+    {
+      "folder": "13_Reports",
+      "file": "04_Ledger_Statement_Report.png",
+      "path": "Finvora_Feature_Documentation/13_Reports/04_Ledger_Statement_Report.png",
+      "description": "Detailed Account-Wise Ledger Statement and Running Balance Report"
+    },
+    {
+      "folder": "13_Reports",
+      "file": "06_Cash_Flow_Statement.png",
+      "path": "Finvora_Feature_Documentation/13_Reports/06_Cash_Flow_Statement.png",
+      "description": "Direct and Indirect Cash Flow Analysis (Operating, Investing, Financing)"
+    },
+    {
+      "folder": "13_Reports",
+      "file": "07_Accounts_Receivable_Payable_Aging.png",
+      "path": "Finvora_Feature_Documentation/13_Reports/07_Accounts_Receivable_Payable_Aging.png",
+      "description": "AR & AP Overdue Aging Brackets (0-30, 31-60, 61-90, 90+ Days)"
+    },
+    {
+      "folder": "13_Reports",
+      "file": "08_Outstanding_Bills_Receivables_Payables.png",
+      "path": "Finvora_Feature_Documentation/13_Reports/08_Outstanding_Bills_Receivables_Payables.png",
+      "description": "Bill-by-Bill Outstanding Invoice Tracking and Pending Balances"
+    },
+    {
+      "folder": "14_AI_Features",
+      "file": "01_Approval_Matrix_and_Policy_Rules.png",
+      "path": "Finvora_Feature_Documentation/14_AI_Features/01_Approval_Matrix_and_Policy_Rules.png",
+      "description": "AI-Assisted Approval Matrix and Multi-Tier Financial Verification Rules"
+    },
+    {
+      "folder": "14_AI_Features",
+      "file": "02_AI_Smart_Invoice_OCR_Processing.png",
+      "path": "Finvora_Feature_Documentation/14_AI_Features/02_AI_Smart_Invoice_OCR_Processing.png",
+      "description": "AI Invoice Document Analysis and Intelligent Ledger Mapping"
+    },
+    {
+      "folder": "15_User_Management",
+      "file": "01_Users_and_Members_Directory.png",
+      "path": "Finvora_Feature_Documentation/15_User_Management/01_Users_and_Members_Directory.png",
+      "description": "Organization Members Directory and Role-Based Access Control"
+    },
+    {
+      "folder": "15_User_Management",
+      "file": "02_Role_Permissions_Matrix.png",
+      "path": "Finvora_Feature_Documentation/15_User_Management/02_Role_Permissions_Matrix.png",
+      "description": "Fine-Grained Permissions Matrix for Accounting, Ledgers and Reports"
+    },
+    {
+      "folder": "16_Settings",
+      "file": "01_User_Profile_Settings.png",
+      "path": "Finvora_Feature_Documentation/16_Settings/01_User_Profile_Settings.png",
+      "description": "User Profile Preferences, Security Credentials and Avatar"
+    },
+    {
+      "folder": "16_Settings",
+      "file": "02_Company_Workspace_Settings.png",
+      "path": "Finvora_Feature_Documentation/16_Settings/02_Company_Workspace_Settings.png",
+      "description": "Company Profile, Base Currency, Address and Registration Information"
+    },
+    {
+      "folder": "16_Settings",
+      "file": "03_Tax_and_GST_Configuration.png",
+      "path": "Finvora_Feature_Documentation/16_Settings/03_Tax_and_GST_Configuration.png",
+      "description": "Statutory GST Tax Settings, GSTIN and Filing Configurations"
+    },
+    {
+      "folder": "17_Other_Features",
+      "file": "01_Hierarchical_Cost_Centers.png",
+      "path": "Finvora_Feature_Documentation/17_Other_Features/01_Hierarchical_Cost_Centers.png",
+      "description": "Departmental and Project Hierarchical Cost Centers Management"
+    },
+    {
+      "folder": "17_Other_Features",
+      "file": "02_Fixed_Assets_Register.png",
+      "path": "Finvora_Feature_Documentation/17_Other_Features/02_Fixed_Assets_Register.png",
+      "description": "Fixed Asset Register with Cost, Useful Life and Depreciation Method"
+    },
+    {
+      "folder": "17_Other_Features",
+      "file": "03_Depreciation_Runner_Modal.png",
+      "path": "Finvora_Feature_Documentation/17_Other_Features/03_Depreciation_Runner_Modal.png",
+      "description": "Automated Asset Depreciation Run and Voucher Generation Tool"
+    },
+    {
+      "folder": "17_Other_Features",
+      "file": "04_Budgets_and_Variance_Analysis.png",
+      "path": "Finvora_Feature_Documentation/17_Other_Features/04_Budgets_and_Variance_Analysis.png",
+      "description": "Fiscal Budget Planning and Real-Time Spend Variance Tracking"
+    },
+    {
+      "folder": "17_Other_Features",
+      "file": "05_GST_Reconciliation_GSTR2B_vs_Books.png",
+      "path": "Finvora_Feature_Documentation/17_Other_Features/05_GST_Reconciliation_GSTR2B_vs_Books.png",
+      "description": "Statutory GST Reconciliation comparing GSTR-2B Inward Data vs Books"
+    },
+    {
+      "folder": "17_Other_Features",
+      "file": "06_MCA_Compliant_Audit_Trail.png",
+      "path": "Finvora_Feature_Documentation/17_Other_Features/06_MCA_Compliant_Audit_Trail.png",
+      "description": "MCA-Mandated Immutable Audit Trail with Edit Timestamps and User Log"
+    },
+    {
+      "folder": "17_Other_Features",
+      "file": "07_Tally_XML_Excel_Migration_Tool.png",
+      "path": "Finvora_Feature_Documentation/17_Other_Features/07_Tally_XML_Excel_Migration_Tool.png",
+      "description": "One-Click Tally ERP 9 / Prime XML and Excel Full Backup Migration Tool"
+    },
+    {
+      "folder": "17_Other_Features",
+      "file": "08_Bulk_CSV_Importer.png",
+      "path": "Finvora_Feature_Documentation/17_Other_Features/08_Bulk_CSV_Importer.png",
+      "description": "Bulk Master and Ledger Import Utility with CSV Mapping"
+    },
+    {
+      "folder": "17_Other_Features",
+      "file": "09_Command_Palette_Navigation.png",
+      "path": "Finvora_Feature_Documentation/17_Other_Features/09_Command_Palette_Navigation.png",
+      "description": "Universal Fast-Action Command Palette (Ctrl+K) for Instant Navigation"
+    },
+    {
+      "folder": "17_Other_Features",
+      "file": "10_Keyboard_Shortcuts_CheatSheet.png",
+      "path": "Finvora_Feature_Documentation/17_Other_Features/10_Keyboard_Shortcuts_CheatSheet.png",
+      "description": "Tally-Compatible Keyboard Shortcuts Quick Reference Modal"
+    },
+    {
+      "folder": "17_Other_Features",
+      "file": "11_Admin_Email_Audit_Logs.png",
+      "path": "Finvora_Feature_Documentation/17_Other_Features/11_Admin_Email_Audit_Logs.png",
+      "description": "Administrative Transactional Email Logs and Delivery Audit"
+    }
+  ]
+}
